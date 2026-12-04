@@ -12,7 +12,7 @@ In AI mode, DeepSeek helps interpret category IDs and notes and drafts suggestio
 
 ## Try it
 
-Open the GitHub Pages site if one is provided, or run it locally:
+Open the **[live BillLens demo](https://rainyboat1029.github.io/billlens/)** in your browser, or run it locally:
 
 ```sh
 python3 run.py
