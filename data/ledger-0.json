@@ -1,0 +1,3485 @@
+[
+{
+"id": "a45a5209-4bad-4e0e-83ea-7471f8cde59b",
+"timestamp": 1787549461000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 77000,
+"id": "c6f87718-6d76-407e-881e-d162ae2eb154",
+"time": 1787549460000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "378d04ea-e4e8-48d2-b713-77dcedb6ce85",
+"timestamp": 1787624581000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 303000,
+"id": "81e74ef5-e8e2-4d94-8ed9-04759531985d",
+"time": 1787624580000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "03e5f684-81e6-46c8-a14a-a46015de2868",
+"timestamp": 1787659381000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 410000,
+"id": "f28c105d-1fb1-4c23-90c1-92cfd3ac94af",
+"time": 1787659380000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "3c71a896-e79a-45aa-82a7-85002b7604fe",
+"timestamp": 1787711821000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 318000,
+"id": "5f557203-3018-40c5-a38f-d547923a7369",
+"time": 1787711820000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "f1d7b8aa-33e9-4723-be6e-d515d77b26d3",
+"timestamp": 1787733661000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "wage",
+"amount": 35000000,
+"id": "9cf99a99-d039-4963-aa4d-76e6a43dede7",
+"time": 1787733660000,
+"tagIds": [],
+"comment": "生活费",
+"type": "income"
+}
+},
+{
+"id": "53add817-ea3a-46d2-bf03-c64428c06f25",
+"timestamp": 1787789101000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 247000,
+"id": "3d9c1724-11e2-4b8f-ab0d-549b6f03675a",
+"time": 1787789100000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "541c18d5-6382-4046-a152-7ae43122c815",
+"timestamp": 1787918941000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 252000,
+"id": "4ef8aa38-9227-4658-9e27-a1c08a6a63ec",
+"time": 1787918940000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "e85666f3-6123-40ba-bd3a-190299ea4514",
+"timestamp": 1788010621000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 143000,
+"id": "4cbd87ad-5c90-4958-b403-e430ec66a787",
+"time": 1788010620000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "b15e27e6-ebf3-453c-a175-4ba6da17f2fb",
+"timestamp": 1788048841000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 170000,
+"id": "2217bead-dbc4-46cb-8e81-973e0becd7b0",
+"time": 1788048840000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "faa09f65-d76d-460b-aa4c-ebf2fb4e1d36",
+"timestamp": 1788226081000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 255000,
+"id": "816bee06-f92e-4339-9cce-a098535b6a43",
+"time": 1788226080000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "d6f75151-78de-4361-b830-b083894e9f37",
+"timestamp": 1788227701000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 261000,
+"id": "2607679d-6050-414a-9d33-a01c353c631c",
+"time": 1788227700000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "db869c8a-01a2-4b4e-b297-1b7787d69991",
+"timestamp": 1788229921000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "wage",
+"amount": 35000000,
+"id": "a03f2a2b-4cde-4e5a-9053-0be24f33b0ee",
+"time": 1788229920000,
+"tagIds": [],
+"comment": "生活费",
+"type": "income"
+}
+},
+{
+"id": "b980ea1e-f4a8-4753-afed-41d706c9cd95",
+"timestamp": 1788229981000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 287000,
+"id": "6f0e2289-23a5-4f88-af02-090bbfdefc15",
+"time": 1788229980000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "4ec8c223-e27f-4be8-9201-d55a3bdc2efd",
+"timestamp": 1788233641000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 154000,
+"id": "9d1de2a0-5d15-4a2f-b2ee-4e4519f9919c",
+"time": 1788233640000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "9f6428ef-643d-49f1-b643-6924ca092b18",
+"timestamp": 1788251341000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "snack",
+"amount": 177000,
+"id": "f7d5f124-81b1-4025-91e4-d0a313932904",
+"time": 1788251340000,
+"tagIds": [],
+"comment": "坚果",
+"type": "expense"
+}
+},
+{
+"id": "e9298400-90b1-4f30-93ea-dac395d85675",
+"timestamp": 1788268921000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 155000,
+"id": "7e62aa0a-1df9-4d78-9c65-39382b0537e6",
+"time": 1788268920000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "06e315e3-086d-46d8-a504-2c3d2bea714d",
+"timestamp": 1788328141000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 204000,
+"id": "3f63af83-bd05-41e6-a11c-70cf49952399",
+"time": 1788328140000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "edcf975c-9f39-4ef1-9b4f-463f1ca505c1",
+"timestamp": 1788338461000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 177000,
+"id": "d269a9a5-ae65-4f33-be3b-890b93f448b3",
+"time": 1788338460000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "244fbafc-fa37-4a6e-9848-fc64296c764d",
+"timestamp": 1788398221000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 192000,
+"id": "10a3d6b2-aa05-411a-b271-5945795e8229",
+"time": 1788398220000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "0aa989b4-07e7-466b-875b-058bb363af43",
+"timestamp": 1788434641000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "taxi",
+"amount": 159000,
+"id": "138efef9-96d4-480f-9eb6-7ae7ffb0dd9e",
+"time": 1788434640000,
+"tagIds": [],
+"comment": "打车",
+"type": "expense"
+}
+},
+{
+"id": "a245d658-a4bf-48e7-b14f-e2d6236e536d",
+"timestamp": 1788481201000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 125000,
+"id": "8e317041-87dd-4eb7-84b2-8054aead44b0",
+"time": 1788481200000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "bc9df599-115d-47cf-b26f-19280aeade9b",
+"timestamp": 1788525721000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 111000,
+"id": "e3838b9e-d5a9-422a-8bc0-83117eb86c57",
+"time": 1788525720000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "972939b0-db43-4386-90d5-fe140bf3d0a7",
+"timestamp": 1788532141000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 319000,
+"id": "15fc899e-4fd5-4dbe-bbdc-968b7afb2c68",
+"time": 1788532140000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "d14bb7f5-3306-4fbc-9d08-2eeac3034515",
+"timestamp": 1788576421000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 212000,
+"id": "7a86f7a2-43c7-4b9a-bd87-a86557b6fb7e",
+"time": 1788576420000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "e42af0ad-88ad-4972-91ce-e715f45eaf1c",
+"timestamp": 1788592981000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "other-expenses",
+"amount": 245000,
+"id": "a1b501d6-d1f9-4dfe-9a76-2d5421f267e2",
+"time": 1788592980000,
+"tagIds": [],
+"comment": "杂费",
+"type": "expense"
+}
+},
+{
+"id": "de27a24e-e134-49f8-90e1-fec9aa069dd3",
+"timestamp": 1788597961000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 72000,
+"id": "0b35b1de-250e-4b34-a4aa-07b49e6397d4",
+"time": 1788597960000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "f1bf55ed-b614-4f78-aa16-b18fc17a4f81",
+"timestamp": 1788608881000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 80000,
+"id": "7e834904-fc17-4498-b87e-4e2b537d9128",
+"time": 1788608880000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "34aa4a20-3f1f-4241-9b6b-f27362438362",
+"timestamp": 1788667681000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 163000,
+"id": "e7a46309-973f-4986-a6b1-cffc070d7109",
+"time": 1788667680000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "08d0323c-08ab-4715-9caa-0c48340252a6",
+"timestamp": 1788739021000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "taxi",
+"amount": 124000,
+"id": "5f49f0fc-40d2-4406-8a32-7e2dbd6a996d",
+"time": 1788739020000,
+"tagIds": [],
+"comment": "打车",
+"type": "expense"
+}
+},
+{
+"id": "cfe07a63-e93e-4707-9903-ff4df30224c5",
+"timestamp": 1788751501000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 80000,
+"id": "0dec6823-fb5c-4d56-98f9-2deafd4bd030",
+"time": 1788751500000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "d337264b-1664-4a40-a259-2559c0f621ad",
+"timestamp": 1788769681000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 57000,
+"id": "4540f426-2d8a-48c0-ac12-7e938005ce74",
+"time": 1788769680000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "4990c224-a1db-4d89-a1ac-6036c05d7b62",
+"timestamp": 1788769921000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 280000,
+"id": "53740902-9620-4f0d-8380-84a03d93fd4c",
+"time": 1788769920000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "190d78d3-21f5-4868-9991-8b8a7a243b32",
+"timestamp": 1788822301000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 121000,
+"id": "24d4589c-16fa-4421-9129-d06743a08f06",
+"time": 1788822300000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "347a7325-a575-4d8b-81e2-99a3cabe5e52",
+"timestamp": 1788831421000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 144000,
+"id": "c0236e49-da6e-4d8e-8778-f742f527b5c2",
+"time": 1788831420000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "6c7be37e-5625-4671-91b3-15ec4b61b0fd",
+"timestamp": 1788844441000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "office",
+"amount": 370000,
+"id": "75d8d8a4-f9c9-4679-a661-f62cbd65680c",
+"time": 1788844440000,
+"tagIds": [],
+"comment": "文具",
+"type": "expense"
+}
+},
+{
+"id": "41b73d54-59d4-428c-855a-e98e42db5b4b",
+"timestamp": 1788847201000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 153000,
+"id": "2eae05cf-96d0-4c5f-94c2-8c2e7c26847f",
+"time": 1788847200000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "b73c30c8-0c64-4801-8858-079eee1addc8",
+"timestamp": 1788876961000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "6CFDE105-8629-4141-8A5B-8A098E770AA0",
+"amount": 411000,
+"id": "11f2d44d-cc35-4834-b4fa-941200d93534",
+"time": 1788876960000,
+"tagIds": [],
+"comment": "网约车",
+"type": "expense"
+}
+},
+{
+"id": "5221cbda-e90b-4887-9e36-d760c285a8c6",
+"timestamp": 1788914941000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 170000,
+"id": "8fcd7f40-73c1-4d2c-81f9-8b521905d591",
+"time": 1788914940000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "80f4edd8-9a1d-4876-b6c8-a64ac4ecbfa2",
+"timestamp": 1788940801000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 251000,
+"id": "5e8766ed-88da-4401-ab40-13ef254b0c4e",
+"time": 1788940800000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "9e475394-49a3-4964-99f3-dd4579e08f86",
+"timestamp": 1788954061000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "subway",
+"amount": 28000,
+"id": "8eaca288-7bb1-4124-8d03-9b723d1926ac",
+"time": 1788954060000,
+"tagIds": [],
+"comment": "地铁",
+"type": "expense"
+}
+},
+{
+"id": "69b52fc2-c9ff-4090-87ee-64febee33d4a",
+"timestamp": 1788955801000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 57000,
+"id": "d75d6769-aa4c-4c60-95a0-cce60e2ec40a",
+"time": 1788955800000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "c5e50641-84c4-4f72-afbb-28f307ffe38e",
+"timestamp": 1788958381000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 265000,
+"id": "bd6b881a-e8f6-40bd-8f97-7044218e0b7b",
+"time": 1788958380000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "b4649035-780c-4fb0-98c6-aeea192a2829",
+"timestamp": 1789010101000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "household",
+"amount": 79000,
+"id": "82ce786f-6fad-4936-8406-c053f895fc55",
+"time": 1789010100000,
+"tagIds": [],
+"comment": "纸巾",
+"type": "expense"
+}
+},
+{
+"id": "3771690c-90eb-42c3-89b2-8a180c5166f0",
+"timestamp": 1789028161000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "subway",
+"amount": 22000,
+"id": "a71f11b2-f9ee-4bc8-bd1e-6912bd313bee",
+"time": 1789028160000,
+"tagIds": [],
+"comment": "地铁",
+"type": "expense"
+}
+},
+{
+"id": "17448971-d3ec-4751-9cbb-b757b6e24482",
+"timestamp": 1789046941000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "snack",
+"amount": 181000,
+"id": "fe48ef63-1e56-4408-8465-3cde776200b5",
+"time": 1789046940000,
+"tagIds": [],
+"comment": "坚果",
+"type": "expense"
+}
+},
+{
+"id": "2b9d7364-4980-4525-91df-24d093151cf9",
+"timestamp": 1789048981000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "cleaning",
+"amount": 36000,
+"id": "2097798c-8cd3-4418-ad41-42bae9729f3f",
+"time": 1789048980000,
+"tagIds": [],
+"comment": "干洗",
+"type": "expense"
+}
+},
+{
+"id": "33b893a5-8607-4fbf-8055-22936fa176ac",
+"timestamp": 1789090921000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "shopping",
+"amount": 1896000,
+"id": "3672d6ae-12b8-4aed-ada7-9a873d9a8079",
+"time": 1789090920000,
+"tagIds": [],
+"comment": "运动鞋",
+"type": "expense"
+}
+},
+{
+"id": "fa556835-c021-4a1b-831e-4b9749d04ce5",
+"timestamp": 1789105741000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "household",
+"amount": 161000,
+"id": "6d80de7c-f4c7-4f2b-88ff-1c385f93d180",
+"time": 1789105740000,
+"tagIds": [],
+"comment": "纸巾",
+"type": "expense"
+}
+},
+{
+"id": "7da69370-5909-4958-811d-d8b30dd09e51",
+"timestamp": 1789120381000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "taxi",
+"amount": 167000,
+"id": "ed2879c1-f09c-4afb-9ebb-079465f456aa",
+"time": 1789120380000,
+"tagIds": [],
+"comment": "打车",
+"type": "expense"
+}
+},
+{
+"id": "cbf93e3f-b1f9-45cb-bdd1-e6c7187f132d",
+"timestamp": 1789168561000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 64000,
+"id": "bbab27f6-04b8-457d-83ed-b92009758340",
+"time": 1789168560000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "7e9ce77a-f797-4c5f-af3c-a661d34979b3",
+"timestamp": 1789205701000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 139000,
+"id": "f735efe6-08d1-4011-be94-0bb452d31e1b",
+"time": 1789205700000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "d4f3318e-f50b-4e1d-98e1-290d97b1ac9d",
+"timestamp": 1789217281000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "electricity",
+"amount": 450000,
+"id": "47d7df79-0c5b-4c59-9ab0-792946709312",
+"time": 1789217280000,
+"tagIds": [],
+"comment": "电费",
+"type": "expense"
+}
+},
+{
+"id": "f1a17500-93f8-4ade-82b5-0c7c83e03b8d",
+"timestamp": 1789220521000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 164000,
+"id": "844a7034-e77f-4e48-90a6-ec179556585e",
+"time": 1789220520000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "36f784cc-d0b3-4175-88a2-835428ad5dc9",
+"timestamp": 1789254601000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "entertainment",
+"amount": 214000,
+"id": "ae7c8f09-7ddf-4bc9-b330-8ce500eb4e11",
+"time": 1789254600000,
+"tagIds": [],
+"comment": "游戏月卡",
+"type": "expense"
+}
+},
+{
+"id": "7f919c89-3b45-43c7-b311-10c8f033b915",
+"timestamp": 1789259101000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 141000,
+"id": "a1320b9d-4de2-48ad-8cb5-9aa705c22d3f",
+"time": 1789259100000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "a2f3bd5d-f04f-4294-9c23-edee2a7147ea",
+"timestamp": 1789263001000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 60000,
+"id": "33736dcc-a7f0-499e-80b5-244a4767e1fa",
+"time": 1789263000000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "c9b4bc96-7d83-41df-94b4-b8d8c44da161",
+"timestamp": 1789288681000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 147000,
+"id": "0b94af3a-4b05-41ae-b153-d69c3e01aaa6",
+"time": 1789288680000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "c974732b-8fae-425e-b278-f801fdb9ba32",
+"timestamp": 1789289041000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 76000,
+"id": "57bb7d97-3ac4-4a9a-bb81-392137161c16",
+"time": 1789289040000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "5b09b845-539e-449c-a0c0-2a351ac44e92",
+"timestamp": 1789291561000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 255000,
+"id": "179a071e-518a-4452-9b4b-1b75321c5296",
+"time": 1789291560000,
+"tagIds": [],
+"comment": "矿泉水",
+"type": "expense"
+}
+},
+{
+"id": "65047845-edb2-4a0f-a6b9-aaf9185ba663",
+"timestamp": 1789300681000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 247000,
+"id": "2a96fb1a-14a0-49e7-bf1b-103cdf1582b0",
+"time": 1789300680000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "160f6d6e-bec6-47ec-a3f1-bdf6e44fbd3e",
+"timestamp": 1789305901000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 184000,
+"id": "b98c67c2-15bd-448f-b261-49edbe4c5ce6",
+"time": 1789305900000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "0671ce23-a557-41cb-a371-613e6c10b601",
+"timestamp": 1789356841000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 221000,
+"id": "04c9d78d-82b3-4599-8604-871926debfdb",
+"time": 1789356840000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "4360c66a-4d9a-4696-b4c4-11c35f381d79",
+"timestamp": 1789371901000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 237000,
+"id": "aec6f024-5bd8-4d40-bc89-1b4a6a50df4d",
+"time": 1789371900000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "804dffe8-8b80-4d3a-a6b6-122f6d956563",
+"timestamp": 1789393141000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "cleaning",
+"amount": 41000,
+"id": "de962a6d-a4fd-47c5-a379-7d45c0aed9c5",
+"time": 1789393140000,
+"tagIds": [],
+"comment": "干洗",
+"type": "expense"
+}
+},
+{
+"id": "e24c6c60-fb7f-46ee-a11a-245e2bcd85d2",
+"timestamp": 1789443541000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 279000,
+"id": "796f74ad-faf5-4496-988a-f3fbd39630d6",
+"time": 1789443540000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "75fe1142-f1a4-4f3b-bbcb-9bcea17870d5",
+"timestamp": 1789445221000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 351000,
+"id": "1a358ca0-0d75-485d-99c9-4309570dc195",
+"time": 1789445220000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "c125516b-9816-4c67-8813-4e5e207b3de0",
+"timestamp": 1789445401000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 94000,
+"id": "4363e5d9-00ed-4b02-b221-8fdc44df96ff",
+"time": 1789445400000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "a573e8ca-9af8-455e-80c3-ea0cb071b0da",
+"timestamp": 1789457041000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "snack",
+"amount": 106000,
+"id": "ee379c65-f212-41e4-aaa3-556c35b7e448",
+"time": 1789457040000,
+"tagIds": [],
+"comment": "坚果",
+"type": "expense"
+}
+},
+{
+"id": "53a000dc-94e2-4f77-9936-578308aca106",
+"timestamp": 1789461901000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 311000,
+"id": "58d5563d-ab2c-431e-a315-128862c33a4f",
+"time": 1789461900000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "d7d5ccbe-de35-41af-a7c3-7e5685903d97",
+"timestamp": 1789467781000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 171000,
+"id": "3a12917c-1a26-4889-b870-3800149e259b",
+"time": 1789467780000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "bdf2e077-8dc1-443e-a97f-65bd73474aa9",
+"timestamp": 1789471141000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "entertainment",
+"amount": 286000,
+"id": "580dc5ab-6a8a-49cb-a405-6360ba28a679",
+"time": 1789471140000,
+"tagIds": [],
+"comment": "游戏月卡",
+"type": "expense"
+}
+},
+{
+"id": "7055114e-7691-4752-ab67-a9fd52c602e2",
+"timestamp": 1789472101000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 213000,
+"id": "d1bc52d9-230d-477e-a225-71594720771f",
+"time": 1789472100000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "94447857-41d8-4452-85ff-d933b0665350",
+"timestamp": 1789518661000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "snack",
+"amount": 174000,
+"id": "197a14e2-ac08-4ba5-b8f6-59ac44ce4ab3",
+"time": 1789518660000,
+"tagIds": [],
+"comment": "坚果",
+"type": "expense"
+}
+},
+{
+"id": "be845f95-bbca-4b41-b366-19a23e056e80",
+"timestamp": 1789518665000,
+"type": "delete",
+"value": "197a14e2-ac08-4ba5-b8f6-59ac44ce4ab3"
+},
+{
+"id": "7646cf57-5584-4bff-a045-46433b246b47",
+"timestamp": 1789527361000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 174000,
+"id": "30f97058-3f9d-42f9-8e8b-ec948f6f915f",
+"time": 1789527360000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "3ce9a9af-b252-41e9-a297-9619a4880c45",
+"timestamp": 1789536061000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 191000,
+"id": "fc394724-9fc2-40a1-bb8f-2ab53451d013",
+"time": 1789536060000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "4d2f9bba-4479-4074-b10a-fae081f8d9df",
+"timestamp": 1789556641000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "office",
+"amount": 484000,
+"id": "498dbfa8-af06-4cf7-a914-57db7aa068f1",
+"time": 1789556640000,
+"tagIds": [],
+"comment": "文具",
+"type": "expense"
+}
+},
+{
+"id": "d7fa41b8-d397-4494-b402-b288c1364fe5",
+"timestamp": 1789607221000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 152000,
+"id": "3a828159-c9d2-4950-ab25-f8a1fc2e6a59",
+"time": 1789607220000,
+"tagIds": [],
+"comment": "矿泉水",
+"type": "expense"
+}
+},
+{
+"id": "27eeae0a-b92c-4dec-a793-7e859e097fe3",
+"timestamp": 1789623121000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 80000,
+"id": "72723b9c-ef44-40d5-bee4-da5a7989e9d0",
+"time": 1789623120000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "53999ac8-b921-41a2-bf61-7877f98a5a34",
+"timestamp": 1789631761000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "other-expenses",
+"amount": 355000,
+"id": "3b3bf4bf-5d7c-4ed1-b40d-e56d1cd86fc1",
+"time": 1789631760000,
+"tagIds": [],
+"comment": "杂费",
+"type": "expense"
+}
+},
+{
+"id": "293256b6-593f-43df-85ad-81d79a575555",
+"timestamp": 1789631941000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "shopping",
+"amount": 3133000,
+"id": "33dcd77f-f179-42d2-a48b-96628f3c4be3",
+"time": 1789631940000,
+"tagIds": [],
+"comment": "运动鞋",
+"type": "expense"
+}
+},
+{
+"id": "307438e6-f4ae-4d02-93fc-ba583c787566",
+"timestamp": 1789639741000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 247000,
+"id": "06ec41ad-ea05-4543-8b0d-590bb0a844e5",
+"time": 1789639740000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "ba8e3338-f478-4090-b9a3-500b42396323",
+"timestamp": 1789692001000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "6CFDE105-8629-4141-8A5B-8A098E770AA0",
+"amount": 558000,
+"id": "ae4001e3-880c-4401-a050-609804d2be09",
+"time": 1789692000000,
+"tagIds": [],
+"comment": "网约车",
+"type": "expense"
+}
+},
+{
+"id": "f65ee8fc-2a23-434a-9a0f-fed5feb36d43",
+"timestamp": 1789829041000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 305000,
+"id": "0eba0ea8-4770-4087-96e6-fec353b97377",
+"time": 1789829040000,
+"tagIds": [],
+"comment": "矿泉水",
+"type": "expense"
+}
+},
+{
+"id": "625d165b-3207-45a3-9a04-f280a86c1fcf",
+"timestamp": 1789864141000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 213000,
+"id": "f3aed0b6-c7ac-4491-9ef8-8334e647cb8f",
+"time": 1789864140000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "cb7dc45a-25f8-4e61-bbdc-773b26a55215",
+"timestamp": 1789883041000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 309000,
+"id": "888564e8-8216-458f-b3cc-ef0346f5a1b4",
+"time": 1789883040000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "6f571d36-4c22-41f4-bbb9-10474d56c5ae",
+"timestamp": 1789895281000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 173000,
+"id": "f341e07a-83f7-4f16-9bf4-a8b2b0c4312d",
+"time": 1789895280000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "a352b6b5-1bf9-4683-b239-91af46191aa0",
+"timestamp": 1789955581000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 271000,
+"id": "63771407-e8e7-4789-9eb2-0109a91c2439",
+"time": 1789955580000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "34d982fb-47e2-4c36-9b5b-d042e951acba",
+"timestamp": 1789975321000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 313000,
+"id": "1f7296ab-7961-4d92-9d39-d0a89a2ef80f",
+"time": 1789975320000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "08afbded-76c3-48fa-a36a-5479e29f9ecb",
+"timestamp": 1789981501000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 272000,
+"id": "b8c9817a-f8be-4831-b237-e45acd02c5e1",
+"time": 1789981500000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "ca7f41e3-dab5-4738-a626-3f9f033ae330",
+"timestamp": 1789988581000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 231000,
+"id": "3571810a-fc13-4d0d-913d-b17d30cbc97d",
+"time": 1789988580000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "801fe30b-38f2-4031-b185-3dc06fc04d79",
+"timestamp": 1790057401000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 316000,
+"id": "83feb17b-fe7b-4ae4-ae78-36a4b4d19ec1",
+"time": 1790057400000,
+"tagIds": [],
+"comment": "矿泉水",
+"type": "expense"
+}
+},
+{
+"id": "76997819-4bd4-421c-a1e3-81f9fb1b0902",
+"timestamp": 1790067001000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "travel",
+"amount": 2550000,
+"id": "2789d059-c6e5-4df2-a5a3-863e1f525265",
+"time": 1790067000000,
+"tagIds": [],
+"comment": "酒店",
+"type": "expense"
+}
+},
+{
+"id": "9a8ca891-41d8-4f61-a44d-d37f05a97aab",
+"timestamp": 1790071741000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 312000,
+"id": "057a40b2-2188-487e-8c5c-715f8c74fc1e",
+"time": 1790071740000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "bdae9f93-0169-4af8-a79b-4bbabcfd527b",
+"timestamp": 1790119441000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 176000,
+"id": "4ba2e161-9fb9-4f50-8476-8b8c54dd0ba5",
+"time": 1790119440000,
+"tagIds": [],
+"comment": "矿泉水",
+"type": "expense"
+}
+},
+{
+"id": "6e1656d0-da57-45e4-a872-f15c3e06571b",
+"timestamp": 1790142181000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "snack",
+"amount": 135000,
+"id": "843baee9-b578-409c-8a75-91f27d575d17",
+"time": 1790142180000,
+"tagIds": [],
+"comment": "坚果",
+"type": "expense"
+}
+},
+{
+"id": "bfc5056e-9661-4afb-92f0-3975b37f58f4",
+"timestamp": 1790143501000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 103000,
+"id": "a31a49dd-2212-4540-8ab7-798807fa22f7",
+"time": 1790143500000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "3a8335f8-d893-4882-abd0-cd12a5aef8a6",
+"timestamp": 1790214121000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "6CFDE105-8629-4141-8A5B-8A098E770AA0",
+"amount": 831000,
+"id": "bc9e28ea-bee8-4626-90e8-ad0186a74a63",
+"time": 1790214120000,
+"tagIds": [],
+"comment": "网约车",
+"type": "expense"
+}
+},
+{
+"id": "e14cbde5-a709-4548-b8e3-621baafb3717",
+"timestamp": 1790244061000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 199000,
+"id": "70c1dca1-756b-4289-8dd6-3cb95685d624",
+"time": 1790244060000,
+"tagIds": [],
+"comment": "矿泉水",
+"type": "expense"
+}
+},
+{
+"id": "b33858a1-a445-4305-8628-087de0aadaba",
+"timestamp": 1790296741000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "office",
+"amount": 496000,
+"id": "13d5316f-32c3-4444-a48c-1d5ca1feb624",
+"time": 1790296740000,
+"tagIds": [],
+"comment": "文具",
+"type": "expense"
+}
+},
+{
+"id": "adfa09b0-3a85-4ed0-9a39-c4ea9571623c",
+"timestamp": 1790309821000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 276000,
+"id": "6c18d982-d1dc-4c53-a12a-8d9bc17a9262",
+"time": 1790309820000,
+"tagIds": [],
+"comment": "矿泉水",
+"type": "expense"
+}
+},
+{
+"id": "7432f79d-1fcc-4634-a43b-e3682e771bd6",
+"timestamp": 1790325661000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 313000,
+"id": "d86f40f6-b239-43c7-974c-77a2dd02de92",
+"time": 1790325660000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "a0d6c1fe-4282-4843-9021-b4206eba35e0",
+"timestamp": 1790392261000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 125000,
+"id": "b9a6442e-9e7d-4b37-b936-d536243d3570",
+"time": 1790392260000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "6b699f07-e50d-4523-990d-cc94b35dcf68",
+"timestamp": 1790396821000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 157000,
+"id": "f037afc6-44d8-4a53-9289-bafae5316960",
+"time": 1790396820000,
+"tagIds": [],
+"comment": "矿泉水",
+"type": "expense"
+}
+},
+{
+"id": "b6910780-666f-4c32-8849-ed813e0dac1c",
+"timestamp": 1790400601000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 224000,
+"id": "ca04c79f-6f15-46ad-adb3-997fe39639be",
+"time": 1790400600000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "4003ff33-280d-4853-a12e-6df3b66f47ac",
+"timestamp": 1790478001000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 67000,
+"id": "e13e213e-bdaa-4a00-a01d-616f121ae3e6",
+"time": 1790478000000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "7487a00c-7b95-4593-ac6f-ba96d974fec5",
+"timestamp": 1790483581000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 215000,
+"id": "f3b7a50d-f373-4a53-b488-f87605e999f3",
+"time": 1790483580000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "68cacfe6-dbc9-4d04-9f1f-2193050842f5",
+"timestamp": 1790513161000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 141000,
+"id": "23a9a9da-816b-4332-8fed-943bb3783a7c",
+"time": 1790513160000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "ee216a55-a93e-4f6f-acdc-db5f84ac2e30",
+"timestamp": 1790514481000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "shopping",
+"amount": 2471000,
+"id": "712ea6b3-6471-4de4-9f22-9dd06aa8b9e0",
+"time": 1790514480000,
+"tagIds": [],
+"comment": "运动鞋",
+"type": "expense"
+}
+},
+{
+"id": "a78ca31e-e4fd-460e-aedd-27f7df7c758b",
+"timestamp": 1790574721000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 277000,
+"id": "40783f0a-072a-48d2-b606-defcdfb85c0d",
+"time": 1790574720000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "63826536-02b8-492a-8736-c45253fb51b9",
+"timestamp": 1790580301000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 144000,
+"id": "83c8cb28-eb4e-42e3-895e-8b6b263cfa5e",
+"time": 1790580300000,
+"tagIds": [],
+"comment": "矿泉水",
+"type": "expense"
+}
+},
+{
+"id": "f980aae3-e87f-44b1-bd66-2a32d4f58692",
+"timestamp": 1790594701000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 345000,
+"id": "7b45145c-1a81-482c-a4e5-0cad66237a04",
+"time": 1790594700000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "8b19a2b6-4050-4845-89c3-e7c01b3bb890",
+"timestamp": 1790603341000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 189000,
+"id": "c6aa7d55-0101-4811-9bca-3cb72ee0289d",
+"time": 1790603340000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "c823802f-b759-4fcf-a92c-fb3437c714cf",
+"timestamp": 1790638201000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 152000,
+"id": "ccb573d9-5810-460e-a729-91b9e8c14743",
+"time": 1790638200000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "84eb99bd-3326-490f-b0ca-5b41f38a1e14",
+"timestamp": 1790647501000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 220000,
+"id": "e7e8f9f6-0a22-4385-859c-945c43fc0527",
+"time": 1790647500000,
+"tagIds": [],
+"comment": "矿泉水",
+"type": "expense"
+}
+},
+{
+"id": "93166586-d8df-41f4-99e0-d64a59242043",
+"timestamp": 1790659141000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "snack",
+"amount": 187000,
+"id": "7912ef4a-efae-4d4e-95fa-8b65fa6672cd",
+"time": 1790659140000,
+"tagIds": [],
+"comment": "坚果",
+"type": "expense"
+}
+},
+{
+"id": "b7a0b785-3479-41f0-8a81-4a7874efd764",
+"timestamp": 1790669581000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 113000,
+"id": "55d85e8d-0046-4d69-aed6-54115b491561",
+"time": 1790669580000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "a3a6a0a9-041f-4d71-831e-f5c379c9cdb6",
+"timestamp": 1790680441000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 273000,
+"id": "26bb7dbd-2d1c-4af0-953e-7c2a26a2c0bd",
+"time": 1790680440000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "858d5cd2-5eb2-4d7e-9438-61cecae5a871",
+"timestamp": 1790725921000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 113000,
+"id": "e4907d49-cc47-43d7-9585-0e21afbc9ca9",
+"time": 1790725920000,
+"tagIds": [],
+"comment": "牛奶馒头",
+"type": "expense"
+}
+},
+{
+"id": "f2ae556f-bdfa-4a88-a90c-9bf857c52302",
+"timestamp": 1790747161000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "cleaning",
+"amount": 43000,
+"id": "bb7b738e-eef7-45cd-8caa-761214a0b00b",
+"time": 1790747160000,
+"tagIds": [],
+"comment": "干洗",
+"type": "expense"
+}
+},
+{
+"id": "af323c2d-fd82-4b76-b5c8-6b7874f806f2",
+"timestamp": 1790811241000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 251000,
+"id": "47529194-75ef-4233-bf12-5eb44d307fe4",
+"time": 1790811240000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "c3406a1a-8387-40e4-a47a-6c082f0db088",
+"timestamp": 1790816161000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "wage",
+"amount": 35000000,
+"id": "b7245d1c-7a59-4f67-8870-fef2b96c1f73",
+"time": 1790816160000,
+"tagIds": [],
+"comment": "生活费",
+"type": "income"
+}
+},
+{
+"id": "fc061e1f-baa6-48e6-9f55-411eeec4e799",
+"timestamp": 1790822401000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 190000,
+"id": "5985ea3f-9eb4-492e-b5af-4c8a989d181c",
+"time": 1790822400000,
+"tagIds": [],
+"comment": "奶茶",
+"type": "expense"
+}
+},
+{
+"id": "0e7e8994-a337-45a6-9b00-47539d2f4116",
+"timestamp": 1790864941000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 74000,
+"id": "9e5af2a4-c379-423e-b262-b8a93c39679d",
+"time": 1790864940000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "6651b3c4-61c0-4cbe-863c-465040a111b9",
+"timestamp": 1790897101000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "charity",
+"amount": 300000,
+"id": "0ef1f012-28c2-4bb2-bcd7-dcef2f87466e",
+"time": 1790897100000,
+"tagIds": [],
+"comment": "捐赠",
+"type": "expense"
+}
+},
+{
+"id": "6b2838e0-133f-4243-8368-2cec0fbeb716",
+"timestamp": 1790906401000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "6CFDE105-8629-4141-8A5B-8A098E770AA0",
+"amount": 1163000,
+"id": "3b2a421a-d1b0-470b-a200-d218798a0d59",
+"time": 1790906400000,
+"tagIds": [],
+"comment": "网约车",
+"type": "expense"
+}
+},
+{
+"id": "b2c0b0bc-a0e9-4efb-aba8-f8eeea59fdda",
+"timestamp": 1790940781000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 114000,
+"id": "1f80a4e8-5bf5-48a0-a232-0fa3280f005d",
+"time": 1790940780000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "43e15c55-9486-4d85-9a24-dd36acc53466",
+"timestamp": 1791011101000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 209000,
+"id": "e29aacea-f49c-4eba-ab91-1f9759f9bb79",
+"time": 1791011100000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "bdd104d7-4db1-4f93-b974-11561bf85d11",
+"timestamp": 1791013141000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 246000,
+"id": "6bca9b3f-18af-466c-b555-d6ae15866ffb",
+"time": 1791013140000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "86ee7b4f-f41e-44e6-b09f-57916685b4b8",
+"timestamp": 1791076081000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 104000,
+"id": "177a8334-5d86-4b34-ae3b-bc975bcb9370",
+"time": 1791076080000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "cd2e4676-fe85-4fb1-b80a-b1d7f8b44bc2",
+"timestamp": 1791091441000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 218000,
+"id": "4f06e95a-d252-4617-84cb-a0385b4c0d73",
+"time": 1791091440000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "36467838-764d-4529-a457-abc6f5fa5d74",
+"timestamp": 1791113461000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 66000,
+"id": "f78530bf-caca-403c-8e08-43c2c0e908a8",
+"time": 1791113460000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "c6cfbfe5-edee-45ef-a119-c05c2a1edb8c",
+"timestamp": 1791171181000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 340000,
+"id": "f1058667-1be0-4df0-ae9c-78bdf8cd9ec3",
+"time": 1791171180000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "a261621f-cc63-458a-8f40-233911a3199d",
+"timestamp": 1791182761000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 82000,
+"id": "0a857746-314d-4386-a5b5-206ed0ce6bc4",
+"time": 1791182760000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "8fe2c3f4-a467-4c0c-b81a-c78f3173b8d9",
+"timestamp": 1791189541000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "snack",
+"amount": 203000,
+"id": "833edd4b-6aed-4872-aea6-d05ea0288056",
+"time": 1791189540000,
+"tagIds": [],
+"comment": "薯片",
+"type": "expense"
+}
+},
+{
+"id": "f6bfce1a-d08c-43c8-b9da-457ab8801b29",
+"timestamp": 1791195661000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "snack",
+"amount": 209000,
+"id": "3ae46155-7139-4e71-94d5-aea4c3bf64e9",
+"time": 1791195660000,
+"tagIds": [],
+"comment": "薯片",
+"type": "expense"
+}
+},
+{
+"id": "a3882a8a-aa81-43cf-9a66-d71a257185b5",
+"timestamp": 1791205561000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "entertainment",
+"amount": 237000,
+"id": "df0c92b9-250a-42a2-a361-bca2104c968a",
+"time": 1791205560000,
+"tagIds": [],
+"comment": "电影",
+"type": "expense"
+}
+},
+{
+"id": "d0f11e05-cb95-4372-9198-e3b8d4a8b1a7",
+"timestamp": 1791245881000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "snack",
+"amount": 120000,
+"id": "4f60e846-40ef-4ec2-841f-92cad1e0014e",
+"time": 1791245880000,
+"tagIds": [],
+"comment": "薯片",
+"type": "expense"
+}
+},
+{
+"id": "4b5a04b0-ff02-42b1-b7d5-759d69cd2483",
+"timestamp": 1791255601000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "entertainment",
+"amount": 161000,
+"id": "b51cecef-3e5b-4ce6-8d2f-4934efc46c08",
+"time": 1791255600000,
+"tagIds": [],
+"comment": "电影",
+"type": "expense"
+}
+},
+{
+"id": "200ae258-a64c-4dd5-8c5b-45dfc28803f8",
+"timestamp": 1791272581000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "office",
+"amount": 414000,
+"id": "2b32ada9-6078-4406-a539-cb1653ec4b93",
+"time": 1791272580000,
+"tagIds": [],
+"comment": "打印",
+"type": "expense"
+}
+},
+{
+"id": "5ad0a51c-782a-4465-9570-4724c7a4084b",
+"timestamp": 1791273841000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 181000,
+"id": "7ee14b90-cb97-4be3-880e-31b034128822",
+"time": 1791273840000,
+"tagIds": [],
+"comment": "奶茶",
+"type": "expense"
+}
+},
+{
+"id": "4475ee53-3aff-476f-99c5-7c3cc89994cc",
+"timestamp": 1791332581000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 149000,
+"id": "3437ccaa-0b4e-4f7c-a430-ca6d570b534d",
+"time": 1791332580000,
+"tagIds": [],
+"comment": "奶茶",
+"type": "expense"
+}
+},
+{
+"id": "40e898f2-affc-4247-a04b-4496b44678f9",
+"timestamp": 1791343561000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "cleaning",
+"amount": 32000,
+"id": "a48792c5-9bab-4340-84ac-8fe63313a101",
+"time": 1791343560000,
+"tagIds": [],
+"comment": "洗衣房",
+"type": "expense"
+}
+},
+{
+"id": "2f96781f-adc7-4e94-ad15-2eaafb9ebfb8",
+"timestamp": 1791371821000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 409000,
+"id": "7f867d5f-0fe3-41ec-808a-58d756947a7a",
+"time": 1791371820000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "b8c730cd-ce31-4752-80b0-9f637b481ae2",
+"timestamp": 1791441661000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "6CFDE105-8629-4141-8A5B-8A098E770AA0",
+"amount": 1094000,
+"id": "76c32dcd-a740-48b2-99bd-2640cef61d03",
+"time": 1791441660000,
+"tagIds": [],
+"comment": "网约车",
+"type": "expense"
+}
+},
+{
+"id": "3eb62c1c-5ba4-4881-87fd-7d46cc858ee3",
+"timestamp": 1791451381000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "office",
+"amount": 735000,
+"id": "67498314-2e9d-4e73-b2ed-df6f096de421",
+"time": 1791451380000,
+"tagIds": [],
+"comment": "打印",
+"type": "expense"
+}
+},
+{
+"id": "7ac3caf8-5200-466c-8d44-17eaa786effc",
+"timestamp": 1791453301000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 391000,
+"id": "c8a94814-5ca2-4132-b5f5-c1a051cdf2f9",
+"time": 1791453300000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "a3262bd0-9f94-4755-adb1-bc287c23aa42",
+"timestamp": 1791461041000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 421000,
+"id": "8d76d7a1-7b50-479e-88ab-4ae4a648a58c",
+"time": 1791461040000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "5cc8512e-e5a2-4e93-a8c5-8dac15de2f14",
+"timestamp": 1791463021000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "electricity",
+"amount": 252000,
+"id": "34456d5b-223b-49e7-96ce-b5254d187e3e",
+"time": 1791463020000,
+"tagIds": [],
+"comment": "电费",
+"type": "expense"
+}
+},
+{
+"id": "dabcf004-4d9c-4671-adc1-0021271ad4c0",
+"timestamp": 1791506281000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 273000,
+"id": "3414c2dc-e9f8-471f-a6d2-1040bb7352c1",
+"time": 1791506280000,
+"tagIds": [],
+"comment": "奶茶",
+"type": "expense"
+}
+},
+{
+"id": "b1e13663-b6ab-48ca-bf4b-3d45c6266064",
+"timestamp": 1791506285000,
+"type": "delete",
+"value": "3414c2dc-e9f8-471f-a6d2-1040bb7352c1"
+},
+{
+"id": "d3f13f19-15d4-47c2-8e9b-ac3162969d5a",
+"timestamp": 1791540481000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 233000,
+"id": "a12f3a94-877b-45cb-80de-8b3eafcf0e77",
+"time": 1791540480000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "c8b6be1f-531f-48d1-a7e2-e6079088ec8a",
+"timestamp": 1791607381000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "4DF1F587-4EBF-42A3-BAF8-01DD36E5409E",
+"amount": 2190000,
+"id": "389bc3dc-ee3a-4808-b898-a70cc9d35f16",
+"time": 1791607380000,
+"tagIds": [],
+"comment": "画册",
+"type": "expense"
+}
+},
+{
+"id": "d4d1e969-87d8-4917-a3f1-5ddff14f10cb",
+"timestamp": 1791609601000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "6CFDE105-8629-4141-8A5B-8A098E770AA0",
+"amount": 1443000,
+"id": "fe111ebc-406c-4132-a564-d13410970046",
+"time": 1791609600000,
+"tagIds": [],
+"comment": "网约车",
+"type": "expense"
+}
+},
+{
+"id": "03d61cbf-951b-4b26-a216-ed03585bc3ad",
+"timestamp": 1791763681000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "other-expenses",
+"amount": 572000,
+"id": "a7321d31-9cce-42d5-ba2d-b00a7d076c0b",
+"time": 1791763680000,
+"tagIds": [],
+"comment": "快递",
+"type": "expense"
+}
+},
+{
+"id": "f3a71b00-35b2-4427-82f0-4abfa845063a",
+"timestamp": 1791782701000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 287000,
+"id": "f1261642-3423-480b-a7ac-56f8ba60491e",
+"time": 1791782700000,
+"tagIds": [],
+"comment": "奶茶",
+"type": "expense"
+}
+},
+{
+"id": "4001bd9b-4b01-4c9f-a7ec-c7ee126e90a3",
+"timestamp": 1791810721000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 334000,
+"id": "e5a15b79-bcc0-4d98-9d3f-69ce52c4641b",
+"time": 1791810720000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "248a1edf-9417-4b43-99fc-afba9bb308bd",
+"timestamp": 1791856621000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 152000,
+"id": "d31615e5-b02e-45f7-9ece-cbffb659f768",
+"time": 1791856620000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "c6bbf658-2f87-4429-bbcf-ecf9daab2302",
+"timestamp": 1791870781000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 159000,
+"id": "37d7d190-90bf-4792-aed6-d460791397a3",
+"time": 1791870780000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "2715818d-c8ee-4c6e-98b0-8f1f73b3a2cf",
+"timestamp": 1791876361000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 178000,
+"id": "4ebe9880-aaf5-486e-8886-6d48fcfd36d1",
+"time": 1791876360000,
+"tagIds": [],
+"comment": "奶茶",
+"type": "expense"
+}
+},
+{
+"id": "caab2b8d-6709-4677-a772-436e3562efe9",
+"timestamp": 1791898021000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 219000,
+"id": "d07884b7-d943-4541-8fe0-4802f435a573",
+"time": 1791898020000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "e4217251-9c09-419a-aafc-54b088d66a76",
+"timestamp": 1791937141000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 273000,
+"id": "5b7042df-e239-43d7-9107-756fbece7145",
+"time": 1791937140000,
+"tagIds": [],
+"comment": "奶茶",
+"type": "expense"
+}
+},
+{
+"id": "c8020ffd-fa28-4648-9bbd-f2eab0227a15",
+"timestamp": 1791943561000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 370000,
+"id": "f18bde0e-8641-4b60-8ce3-b0cc1202952f",
+"time": 1791943560000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "e4d7738a-e6d2-4df9-ab20-0eff1724d5b3",
+"timestamp": 1791979261000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 312000,
+"id": "cd5e4aa0-ff22-42e6-8444-0054dd3f4006",
+"time": 1791979260000,
+"tagIds": [],
+"comment": "奶茶",
+"type": "expense"
+}
+},
+{
+"id": "d6bbcb67-a2f7-47f9-89bf-34ca8c6a8fcf",
+"timestamp": 1791986881000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 263000,
+"id": "023a80a2-2ed5-4b12-bf1d-490eed97ec76",
+"time": 1791986880000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "b15adcf2-7e95-48cb-b286-dfae4c0b0f70",
+"timestamp": 1792044961000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 434000,
+"id": "1be7f3cf-4b80-4828-a3ab-6283c2ae35d2",
+"time": 1792044960000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "bdedf0d4-1420-4d4d-87e2-3671368dc5bf",
+"timestamp": 1792107601000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 408000,
+"id": "a01ac23a-cfd3-4b74-bf7d-c86b692a4f0e",
+"time": 1792107600000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "e1f77a88-abd5-41ae-b047-2ec8d6db0106",
+"timestamp": 1792127941000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 317000,
+"id": "3b164943-31a5-4c4a-91eb-d086c40f3609",
+"time": 1792127940000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "43b5e670-1e50-4134-8e18-a9291df2712d",
+"timestamp": 1792156261000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 206000,
+"id": "75ff199d-6ab6-414f-a207-c6c03bf449fd",
+"time": 1792156260000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "23abac2e-d3b9-4d98-bbf2-f1086b46159a",
+"timestamp": 1792218901000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 297000,
+"id": "696c63d6-f5ea-4065-877e-f32a3f3f37ea",
+"time": 1792218900000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "0ef6df4f-8ea4-4c66-be3a-46a379265fef",
+"timestamp": 1792224001000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "hongbao-income",
+"amount": 20000000,
+"id": "bec49ab4-6fc8-40d2-982c-ba01600a6732",
+"time": 1792224000000,
+"tagIds": [],
+"comment": "红包",
+"type": "income"
+}
+},
+{
+"id": "24f8c385-e7cc-4215-b793-7b867bffb6a4",
+"timestamp": 1792246381000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "office",
+"amount": 517000,
+"id": "8189ac45-9da9-48f2-834b-4b949785f4f8",
+"time": 1792246380000,
+"tagIds": [],
+"comment": "打印",
+"type": "expense"
+}
+},
+{
+"id": "7f8870a9-3f1e-4d5b-bdca-9202b34ed4fa",
+"timestamp": 1792314601000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 404000,
+"id": "1aefca62-e22b-44a6-ad32-a901faf20ac0",
+"time": 1792314600000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "dce58d7d-997f-4df0-8a1f-78832a244cae",
+"timestamp": 1792332241000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 155000,
+"id": "65322a48-cbbc-4c94-99f4-8c75687dd512",
+"time": 1792332240000,
+"tagIds": [],
+"comment": "奶茶",
+"type": "expense"
+}
+},
+{
+"id": "d73c8a36-290d-4ec3-81b0-fb6abc0e0865",
+"timestamp": 1792387441000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 273000,
+"id": "99df209b-ca5d-4e7d-b93c-bcdd42c927b9",
+"time": 1792387440000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "90048542-b225-4e57-b7cc-40da521858f4",
+"timestamp": 1792394581000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "shopping",
+"amount": 3110000,
+"id": "32fe1f36-42a5-4162-bcf1-fcb54109d8d6",
+"time": 1792394580000,
+"tagIds": [],
+"comment": "卫衣",
+"type": "expense"
+}
+},
+{
+"id": "d72f537c-4bfc-4a30-aa51-22f77f6323a3",
+"timestamp": 1792405141000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "electricity",
+"amount": 248000,
+"id": "88bba317-5b6e-48b0-85e9-251c1b3a953c",
+"time": 1792405140000,
+"tagIds": [],
+"comment": "电费",
+"type": "expense"
+}
+},
+{
+"id": "6b379413-6d02-47c2-9ffd-3d40773c2b1a",
+"timestamp": 1792455361000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 415000,
+"id": "5105122a-b088-4411-b775-70a4bf168da7",
+"time": 1792455360000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "134d2c81-ad0a-4387-b5ea-c4c1fffcbff7",
+"timestamp": 1792488181000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 216000,
+"id": "f429c622-f52b-4549-95c0-a74d45b669f7",
+"time": 1792488180000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "a2d92973-5c41-4d05-a315-1d0c2e367dcb",
+"timestamp": 1792503301000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 124000,
+"id": "4e640cd4-c730-47cb-a085-da1fd958b1e6",
+"time": 1792503300000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "9c13aef3-0543-47ba-874d-b5fea5826fb2",
+"timestamp": 1792551661000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 120000,
+"id": "9d373731-ff01-4e80-90fe-52d4db68f275",
+"time": 1792551660000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "ee7653c9-bc8d-4872-aebe-17730bbe27a8",
+"timestamp": 1792551901000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 80000,
+"id": "c7132891-5050-4652-bbc5-5c33ec1072ee",
+"time": 1792551900000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "fb518504-cf00-41ca-9498-c004ffbd8d4a",
+"timestamp": 1792566301000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "hongbao-income",
+"amount": 2000000,
+"id": "2ce678fe-73d6-4426-a7d0-e597bde3a6e4",
+"time": 1792566300000,
+"tagIds": [],
+"comment": "红包",
+"type": "income"
+}
+},
+{
+"id": "7c13b267-7bf2-47f5-82b8-5bb8180ecb0d",
+"timestamp": 1792575961000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "snack",
+"amount": 159000,
+"id": "38bd3c69-08a6-4b0f-bf43-3e0300755f64",
+"time": 1792575960000,
+"tagIds": [],
+"comment": "薯片",
+"type": "expense"
+}
+},
+{
+"id": "08ad794c-24fd-4172-a5c6-9b8ec1d6023d",
+"timestamp": 1792585141000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 133000,
+"id": "63a366aa-6cfd-4940-bfcf-6d859526e3d0",
+"time": 1792585140000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "a01235b8-6a64-4531-b7da-ea11369ee145",
+"timestamp": 1792640401000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 253000,
+"id": "29e78b06-a72e-4508-9755-c6de88b409c8",
+"time": 1792640400000,
+"tagIds": [],
+"comment": "奶茶",
+"type": "expense"
+}
+},
+{
+"id": "dc97b77e-182e-40e5-96ae-eb42207c9f6c",
+"timestamp": 1792653901000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "gifts",
+"amount": 374000,
+"id": "02f1679e-f796-4f83-83a5-38c4cfc31601",
+"time": 1792653900000,
+"tagIds": [],
+"comment": "伴手礼",
+"type": "expense"
+}
+},
+{
+"id": "797b0779-5760-4f21-9dbc-8d63a8b5c45d",
+"timestamp": 1792664881000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 162000,
+"id": "05fbec3a-2dc3-48f2-b037-e03480ea8397",
+"time": 1792664880000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "c5445ce8-8ddb-4bc1-8689-a21ec74d5921",
+"timestamp": 1792670701000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 453000,
+"id": "6ca06496-aad7-47c0-ba53-c17641db898e",
+"time": 1792670700000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "6f6894cc-48be-4fa6-b5f2-17b0e98e99de",
+"timestamp": 1792742581000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 313000,
+"id": "e2856ec6-7f91-4286-b1b1-891a0593dba2",
+"time": 1792742580000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "8dd4c0f7-4067-4507-ac21-a8d6578a628f",
+"timestamp": 1792742881000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 331000,
+"id": "a2e3f93a-873b-4903-8075-916ea060846c",
+"time": 1792742880000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "4afa5e69-4a05-4e92-93a4-3d900d7f139b",
+"timestamp": 1792758181000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 201000,
+"id": "01ba985a-32b5-48fd-a577-bb54aebcb0aa",
+"time": 1792758180000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "5da9e5c9-0cd5-43e3-ac3c-d40d2ffa1f86",
+"timestamp": 1792758185000,
+"type": "delete",
+"value": "01ba985a-32b5-48fd-a577-bb54aebcb0aa"
+},
+{
+"id": "675ad461-7e65-4ba5-93e6-61595aecfabb",
+"timestamp": 1792763341000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 176000,
+"id": "e9de0479-4044-4aa0-8a30-421862f2a21b",
+"time": 1792763340000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "458dff2d-fbfa-4797-80f5-b4a3556ecb72",
+"timestamp": 1792803781000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 95000,
+"id": "60bb9aee-e516-4931-8101-2ad6c086ee53",
+"time": 1792803780000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "f9994f18-5845-4b3a-81a5-008adf7a9c99",
+"timestamp": 1792807921000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 164000,
+"id": "7deb30ad-e2bc-4763-bb52-882f21b1aed2",
+"time": 1792807920000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "cabd4f53-7e00-4bd9-a791-3051341aa3ee",
+"timestamp": 1792810141000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "shopping",
+"amount": 2980000,
+"id": "47868e4a-4b35-4e93-8b3e-90b7d7435571",
+"time": 1792810140000,
+"tagIds": [],
+"comment": "卫衣",
+"type": "expense"
+}
+},
+{
+"id": "512d126e-313b-459a-94b5-9e2d1e308b51",
+"timestamp": 1792811161000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "hongbao-income",
+"amount": 1600000,
+"id": "09eff2b4-a4de-4a8d-bb77-cbb442ecdcf9",
+"time": 1792811160000,
+"tagIds": [],
+"comment": "红包",
+"type": "income"
+}
+},
+{
+"id": "9621a9d3-20a8-4932-8c99-a6afb69307f8",
+"timestamp": 1792836961000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "snack",
+"amount": 180000,
+"id": "93cde609-5e73-452b-bd91-4b0e60307b75",
+"time": 1792836960000,
+"tagIds": [],
+"comment": "薯片",
+"type": "expense"
+}
+},
+{
+"id": "c8c259a2-166b-4525-a283-9f31f9061ffb",
+"timestamp": 1792891261000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "refund",
+"amount": 3000000,
+"id": "b1f2ad8b-ecd8-4a48-bfe9-5413e42a872f",
+"time": 1792891260000,
+"tagIds": [],
+"comment": "报销",
+"type": "income"
+}
+},
+{
+"id": "b9015459-661c-441c-8a40-c9e8ff1a5c0c",
+"timestamp": 1792926121000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 198000,
+"id": "10053d2c-76cc-4573-88ec-379a602533dc",
+"time": 1792926120000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "8b9f684a-67f1-46a2-a2b6-c50c8de63750",
+"timestamp": 1792936381000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 131000,
+"id": "667cd60b-7924-4ede-8f7e-da112df83c66",
+"time": 1792936380000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "4ce76f14-6602-4c12-8cb9-1cbe92f48d21",
+"timestamp": 1792973761000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 263000,
+"id": "e6077d79-1017-4d2b-bf4e-302c31e7aed1",
+"time": 1792973760000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "309ff5b2-0be0-471d-8197-05ee1bc6b08b",
+"timestamp": 1792978321000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 352000,
+"id": "28f1a81b-c0bd-4d84-a445-7ea432830689",
+"time": 1792978320000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "9bd2d202-799d-449e-abe2-eb3bd26c0cf8",
+"timestamp": 1792984441000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 437000,
+"id": "a53fddc9-099f-4c9f-ab7f-e26b91c3098c",
+"time": 1792984440000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "c9fdac3d-0f65-48f4-a873-af26c417857d",
+"timestamp": 1792991101000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 400000,
+"id": "627292f8-3f9a-4884-a594-09c145619fc0",
+"time": 1792991100000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "9c9affde-8b2c-4282-a8ea-1b4380373ba8",
+"timestamp": 1792991941000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 161000,
+"id": "0b22a431-f16d-48f3-9658-c99a206c2856",
+"time": 1792991940000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "a076e64b-25a5-4d39-9ddf-fec860446ef6",
+"timestamp": 1792998421000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "C91E9670-55D7-4523-87F6-CA33D0E475A9",
+"amount": 1610000,
+"id": "a2e5c7d7-0c6f-4fcc-87dd-58d9c4ad1006",
+"time": 1792998420000,
+"tagIds": [],
+"comment": "高铁票",
+"type": "expense"
+}
+},
+{
+"id": "98a7a86f-b06a-4c91-b247-801dac77a055",
+"timestamp": 1793004421000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 473000,
+"id": "34893498-1143-40ff-813f-b5cdd85bbb6b",
+"time": 1793004420000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "36667dc9-153f-42cd-ae54-a836e056a8d5",
+"timestamp": 1793004721000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 395000,
+"id": "9b750362-26bc-4858-85d6-d5e9b12e1de2",
+"time": 1793004720000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "75379466-a233-4a67-aac0-a7800a1afaea",
+"timestamp": 1793021521000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 119000,
+"id": "0a68253a-0a6f-4154-a837-6dcd8299ed6e",
+"time": 1793021520000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "19f2d5ff-2c84-4e81-833e-a73ea0123246",
+"timestamp": 1793058721000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "89705D72-AACB-4E7D-8761-E69B7A4C7244",
+"amount": 324000,
+"id": "5f2ee40d-ada6-4cc4-a8b3-e3aa53c69b0a",
+"time": 1793058720000,
+"tagIds": [],
+"comment": "奶茶",
+"type": "expense"
+}
+},
+{
+"id": "09775df3-de84-465a-ae69-8e5fa9e2fa40",
+"timestamp": 1793076301000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "hongbao-income",
+"amount": 1000000,
+"id": "8dc508c6-a2c8-4c32-8417-c5300d72cb97",
+"time": 1793076300000,
+"tagIds": [],
+"comment": "红包",
+"type": "income"
+}
+},
+{
+"id": "ea015583-19c1-4c26-8647-ebd16bec1ab7",
+"timestamp": 1793096461000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 290000,
+"id": "00bc22cb-1be4-45db-ab54-af7771436e1d",
+"time": 1793096460000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "5e6e383a-036f-4ab9-a7dd-192bee36196b",
+"timestamp": 1793102701000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 269000,
+"id": "321a6ec1-7934-40b8-b48b-b0750c9c20ef",
+"time": 1793102700000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "c95ab050-2381-41e9-9296-9d35df3648fb",
+"timestamp": 1793106301000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 301000,
+"id": "0059865a-0a1f-443b-86e0-673a8d2f29e7",
+"time": 1793106300000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "420c7738-b5cb-42f6-8fe5-e1ab4f314b00",
+"timestamp": 1793109481000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "travel",
+"amount": 2740000,
+"id": "4b2e7245-e07b-49d8-8a55-27a25fb65b55",
+"time": 1793109480000,
+"tagIds": [],
+"comment": "酒店",
+"type": "expense"
+}
+},
+{
+"id": "6bfa1535-2f4d-4051-8d52-84b5dcc98e43",
+"timestamp": 1793142481000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 355000,
+"id": "c3813ce6-b5a2-4061-acd9-e62a08411c07",
+"time": 1793142480000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "6e40b885-0538-49eb-9187-b6ec08c401a1",
+"timestamp": 1793183221000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "hongbao-income",
+"amount": 1000000,
+"id": "85f35c2e-ead2-4c16-89d7-dc2aaf8c3e74",
+"time": 1793183220000,
+"tagIds": [],
+"comment": "红包",
+"type": "income"
+}
+},
+{
+"id": "ef115a1b-940a-4624-a44a-b3ad90fb2d7d",
+"timestamp": 1793184901000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "electronics",
+"amount": 1082000,
+"id": "947dbe2d-857d-496d-8e20-48dc73fa5648",
+"time": 1793184900000,
+"tagIds": [],
+"comment": "充电头",
+"type": "expense"
+}
+},
+{
+"id": "914829fa-7f6d-4839-8dfb-6f3ae9f0ef41",
+"timestamp": 1793234521000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 67000,
+"id": "63cc537b-1e23-4eb4-92fe-f478d6948ded",
+"time": 1793234520000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "1e6cc084-d323-49ae-8a14-c57985abe2ed",
+"timestamp": 1793248801000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 108000,
+"id": "9efd55d2-38d9-49ab-9b49-5244c92bdd5a",
+"time": 1793248800000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "93484239-6bcb-4706-8f71-e7f5c6164261",
+"timestamp": 1793260621000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "office",
+"amount": 364000,
+"id": "4110b8bc-24c1-476c-b4d6-d11fd0cce893",
+"time": 1793260620000,
+"tagIds": [],
+"comment": "打印",
+"type": "expense"
+}
+},
+{
+"id": "724bf80b-6797-4ab1-ab2b-50b5b21a30cc",
+"timestamp": 1793270281000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "taxi",
+"amount": 100000,
+"id": "9a14e75a-7199-40b3-9416-c610a5464f6d",
+"time": 1793270280000,
+"tagIds": [],
+"comment": "打车",
+"type": "expense"
+}
+},
+{
+"id": "631bcb09-ae12-4a3c-839e-0d8b11354113",
+"timestamp": 1793284621000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 454000,
+"id": "643ab9e2-12b9-4a01-800b-b5f97d652135",
+"time": 1793284620000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "f00e60f8-fe3d-456b-978b-66419807633c",
+"timestamp": 1793322061000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 173000,
+"id": "79a5fd62-1b75-4b20-bbde-a8c3d375eff1",
+"time": 1793322060000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "79b6fcb9-27c1-4a26-bb14-b195a8ce4082",
+"timestamp": 1793325601000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "household",
+"amount": 85000,
+"id": "f0e02c42-a824-49f1-8d09-49799cd5f2bb",
+"time": 1793325600000,
+"tagIds": [],
+"comment": "洗衣液",
+"type": "expense"
+}
+},
+{
+"id": "1a1f80d1-8c7e-40c1-a994-2abdc5174a9f",
+"timestamp": 1793344741000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 197000,
+"id": "98772790-c172-4f06-b8b8-f27000f72d3c",
+"time": 1793344740000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "3657c7bb-78e1-4be6-a4fe-5561153a8e30",
+"timestamp": 1793355241000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 260000,
+"id": "568a8c29-b221-4139-88ba-9bd97e318ad6",
+"time": 1793355240000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "03f9c73e-a07c-40a8-a6da-053ee551550e",
+"timestamp": 1793365321000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "launch",
+"amount": 409000,
+"id": "60ed33a0-b9b2-43e3-aa18-13454fd3e758",
+"time": 1793365320000,
+"tagIds": [],
+"comment": "食堂午饭",
+"type": "expense"
+}
+},
+{
+"id": "af0af748-0263-48f7-8139-7a296d4fdbf8",
+"timestamp": 1793366881000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 371000,
+"id": "394afbe9-1bea-405e-8879-b6633f9b6bb2",
+"time": 1793366880000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+},
+{
+"id": "f7629cb0-fc94-4a42-9f25-d23dab5b95f4",
+"timestamp": 1793369701000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "taxi",
+"amount": 215000,
+"id": "0b43b6dd-001a-4fd3-a74c-00f42a43f047",
+"time": 1793369700000,
+"tagIds": [],
+"comment": "打车",
+"type": "expense"
+}
+},
+{
+"id": "de9ac5ee-37de-4aed-9690-4bebdbc47e5e",
+"timestamp": 1793370001000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "breakfast",
+"amount": 110000,
+"id": "a2e8fec0-ed19-457a-9b8e-9a820da9f44a",
+"time": 1793370000000,
+"tagIds": [],
+"comment": "包子豆浆",
+"type": "expense"
+}
+},
+{
+"id": "048d09c8-78ea-4c3a-a104-14281f10a0b3",
+"timestamp": 1793439661000,
+"type": "update",
+"value": {
+"creatorId": 100000001,
+"categoryId": "dinner",
+"amount": 372000,
+"id": "79ad8999-3e0b-45cd-a23f-03ccd6e3a71e",
+"time": 1793439660000,
+"tagIds": [],
+"comment": "食堂晚饭",
+"type": "expense"
+}
+}
+]

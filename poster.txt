@@ -1,0 +1,149 @@
+BillLens — plain-text version of the A3 poster
+PSP002 RLPBL · Studio 8 / Group 16 · 30 October 2026
+
+An AI assistant that reads a student's spending ledger and says which category to
+cut first — not "spend less".
+
+Format: working prototype · Model: deepseek-chat · Screens: 3 steps
+Data: synthetic ledger, 228 transactions · Budget: ¥3,500 / month
+
+
+CONTEXT
+An on-campus student receives one lump sum a month from their parents and pays for
+everything by phone, across WeChat, Alipay, a bank card and the campus card. The
+budgeting app they use can export the month as JSON.
+
+TARGET USERS
+First- and second-year undergraduates living on campus on ¥1,000–2,000 a month —
+about 80% of Chinese students, mean ≈ ¥1,744 (MyCOS 2025, n = 2,783) — with no
+income of their own and managing money alone for the first time.
+
+PROBLEM OR NEED
+By the 20th the money is gone and the student cannot say where it went, or which
+spending to cut first. The export's category names are the app's guesses — raw ids
+such as launch or a UUID.
+
+PURPOSE
+A working prototype that turns that export into a readable month, then names the one
+category to act on, a weekly cap, three concrete actions and the routes not to take.
+
+
+01 · THE PROBLEM — A month of spending that nobody can actually see.
+
+The allowance lands as one lump sum on the 1st and is gone by the 20th. The student
+cannot say where it went — and it is not carelessness.
+
+1. Paying by phone erases the moment of paying. Scan, done. No cash leaves the hand,
+   so the cost is felt less sharply: less immediate, less rehearsed payment weakens the
+   aversive impact of paying (Soman, 2001).
+2. The money lives in four places at once. WeChat, Alipay, a bank card and the campus
+   card. There is no single view of the month, so no one can total it.
+3. A lump sum arrives with no allocation. Nothing divides the month into weeks, so
+   nothing caps a week — the first ten days set the pace for the rest.
+4. Nobody was taught to read a statement. Categories in the export are the app's
+   guesses: launch, dinner, a raw UUID. Meaning is not in the data. Financial
+   education does move budgeting behaviour, so this gap is teachable (Tan et al., 2025).
+
+
+02 · WHO IT IS FOR — Students living on a monthly allowance.
+
+Everything paid by phone, nothing in a savings habit yet, and a month that is only
+legible once it is over.
+
+Tags: on-campus resident · ¥1,000–2,000 / month · no income of their own · pays by
+scan · first time managing money alone.
+
+The moment it is designed for: 22:40 on the 21st. ¥86 left in the account, ten days
+until the allowance lands, and no idea which of this month's 103 payments caused it.
+
+Deliberately out of scope: earning, investing, credit and loans. The product only
+helps a student read money already spent — it never moves money, never opens a loan,
+and never lets someone else pay.
+
+
+03 · WHAT IT DOES — Three screens, one loop.
+
+1. Import the ledger. Drop in the app's JSON export. The AI works out the file is an
+   event log and that amounts are stored in 1/10000 yuan — the program checks that
+   claim independently.
+2. See where it went. 21 raw category ids become 10 readable categories. Totals,
+   shares, month-on-month and the overrun are all recomputed by the program, never
+   taken from the model.
+3. Know what to cut. The pressure point, a weekly cap, three actions ranked by
+   "fast effect, low pain", the routes to avoid and a month-end checkpoint. Every
+   figure is traceable to a line item.
+
+
+04 · HOW IT WORKS — The AI reasons, the program computes.
+
+The AI does the reading
+- Guesses the amount unit and shows its arithmetic
+- Files "bubble tea / ride-hail / art book" into 10 fixed categories, each with a
+  confidence and a reason
+- Writes the diagnosis: why this category, not another
+
+The program does the maths
+- Replays the event log — a delete really deletes — 234 ops → 228 live transactions
+- Converts units, sums, ranks, draws, computes the overrun
+- Recomputes every number the model returns and flags mismatches
+
+Next month's plan
+The model is handed the figures only — ¥4,163.20 spent, ¥663.20 over, Transport 20% —
+and writes next month: one pressure point, three actions ranked fast-effect /
+low-pain, each with a category and a share to cut, plus the weekly cap to hold.
+
+Anything that maps to no category or number is dropped. Our model read "cut 10%" as
+10% of the budget: ¥350 a week on one run, ¥800 on the shipped sample. The program's
+budget ÷ 4.33 gives ¥808, and the printed
+cap is the program's.
+
+
+05 · RUNNING ON A SYNTHETIC LEDGER — 2026-09-01 → 10-29
+
+¥4,163.20   spent in October, 103 transactions
+¥663.20     over budget, against ¥3,500
++18.9%      over budget, +32% vs September
+42%         food, the largest category
+4–5 s       per AI call, about 1,400 in / 900 out tokens
+
+
+HOW AI WAS USED
+Writing the demo's web code — the HTML, CSS and JavaScript of the prototype were
+drafted with AI assistance.
+Inside the product — the model reads the export, files each transaction into one of
+10 categories and drafts the advice text; the program recomputes every number it
+returns.
+Laying out this poster — the copy and the layout were drafted with AI, then edited
+by hand.
+Every figure, quotation and citation on this poster was checked by the group against
+the ledger and the cited papers.
+
+WHEN AND HOW TO USE IT
+When — on the day the allowance lands, to set the weekly cap; again in the last week
+of the month, to check the gap before it becomes a problem.
+How — run python3 run.py, drop in the budgeting app's JSON export, read step 2 to see
+where the money went, then act on step 3.
+What to take away — the pressure point, the weekly cap and one of the three actions.
+Change one category at a time, not five.
+
+LIMITS AND RISKS
+Limitation. Only what the student records and exports is visible: the month has to be
+entered in the app, then imported. Watching spending live is not possible yet — that
+would need a partnership with the payment platforms.
+Risk. A ledger is personal data — where, how much — so a leak matters; and the AI can
+misfile a line or write advice that does not fit the month.
+Risk note. The plan only ever spends less; never borrowing, instalments or
+third-party payment. Not financial advice.
+
+
+REFERENCES
+Soman, D. (2001). Effects of payment mechanism on spending behavior: The role of
+rehearsal and immediacy of payments. Journal of Consumer
+Research, 27(4), 460–474. doi:10.1086/319621
+Tan, Xiao, Meng & Xu (2025). International Journal of Bank Marketing, 43(3), 506–521.
+doi:10.1108/IJBM-05-2024-0285
+Xiao, J. J., Porto, N., Cruz, L. & An, T. (2026). Journal of Consumer Affairs, 60(3).
+doi:10.1111/joca.70069
+
+† Sample data: the ledger in §05 is a synthetic dataset built for this prototype
+(2026-09-01 → 10-29). No real personal or financial data is used.

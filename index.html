@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BillLens · Where did your allowance go?</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#" id="brandHome">
+    <span class="mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+        <circle cx="10.5" cy="10.5" r="6.2"/><path d="M15.2 15.2 21 21" stroke-linecap="round"/>
+        <path d="M8 9.2h5M8 11.8h3.2" stroke-linecap="round"/>
+      </svg>
+    </span>
+    <span class="name"><b>BillLens</b></span>
+    <span class="tag">PSP002 · Studio 8 / Group 16 · prototype</span>
+  </a>
+
+  <nav class="steps" id="steps" aria-label="Flow">
+    <button class="step" data-step="1" type="button"><i>1</i><span>Import ledger</span></button>
+    <button class="step" data-step="2" type="button" disabled><i>2</i><span>Categories</span></button>
+    <button class="step" data-step="3" type="button" disabled><i>3</i><span>Advice</span></button>
+  </nav>
+
+  <button class="icon-btn" id="settingsBtn" type="button" title="Settings">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+      <circle cx="12" cy="12" r="3.1"/>
+      <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.56V21a2 2 0 1 1-4 0v-.09A1.7 1.7 0 0 0 8.9 19.3a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.7 15a1.7 1.7 0 0 0-1.56-1H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.7 8.9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.7h.09A1.7 1.7 0 0 0 10.1 3.14V3a2 2 0 1 1 4 0v.09A1.7 1.7 0 0 0 15.1 4.7a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.3 9v.09a1.7 1.7 0 0 0 1.56 1.01H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1z"/>
+    </svg>
+  </button>
+</header>
+
+<main>
+
+  <!-- ==================== ① import ==================== -->
+  <section class="view" id="view-import">
+    <div class="hero">
+      <p class="eyebrow">AI ledger assistant · a month in 3 steps</p>
+      <h1>Where did your <br class="br-m">allowance actually go?</h1>
+      <p class="lede">Drop in the ledger your budgeting app exports. The AI reads it and files every transaction, <br class="br-m">and when you are over budget it tells you <b>which category to cut first</b> — not just “spend less”.</p>
+    </div>
+
+    <div class="import-grid">
+      <div class="panel">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-tab="file" type="button">Upload file</button>
+          <button class="tab" data-tab="paste" type="button">Paste JSON</button>
+          <button class="tab" data-tab="demo" type="button">Use the sample</button>
+        </div>
+
+        <div class="tabpane" data-pane="file">
+          <div class="dropzone" id="dropzone" tabindex="0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="dz-icon">
+              <path d="M12 16V4m0 0 4 4m-4-4L8 8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M4 15v3.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V15" stroke-linecap="round"/>
+            </svg>
+            <p class="dz-title">Drop the ledger JSON here, or <span class="link">choose a file</span></p>
+            <p class="dz-sub">Handles the app's event log (update / delete) as well as a plain array of transactions</p>
+            <input type="file" id="fileInput" accept=".json,.txt,application/json" hidden>
+          </div>
+          <p class="dz-hint">Where it comes from: your budgeting app → Settings / Backup → Export, saved as JSON. No export button? Use the “Paste JSON” tab.</p>
+        </div>
+
+        <div class="tabpane" data-pane="paste" hidden>
+          <textarea id="pasteBox" spellcheck="false" placeholder='[{"type":"update","value":{"id":"…","time":1788226608047,"amount":65000,"categoryId":"breakfast","type":"expense"}}, …]'></textarea>
+          <button class="btn ghost small" id="parsePasteBtn" type="button">Parse this JSON</button>
+        </div>
+
+        <div class="tabpane" data-pane="demo" hidden>
+          <div class="demo-card">
+            <div>
+              <b>Sample ledger · ledger-0.json</b>
+              <p>A generated export for 2026-09-01 → 10-29: 234 operations, 228 live transactions, amounts stored in 1/10000 yuan. No real records.</p>
+            </div>
+            <button class="btn ghost small" id="loadDemoBtn" type="button">Load</button>
+          </div>
+        </div>
+
+        <div class="file-info" id="fileInfo" hidden></div>
+
+        <div class="run-row">
+          <label class="chk"><input type="checkbox" id="sendComments" checked>
+            <span>Send notes to the AI<small>more accurate; off sends only categories and amounts</small></span></label>
+          <button class="btn primary" id="runBtn" type="button" disabled>
+            <span class="btn-label">Read this ledger with AI</span>
+          </button>
+        </div>
+      </div>
+
+      <aside class="side-col">
+        <div class="mini">
+          <h3>What the AI does</h3>
+          <p>Reads the format, guesses the amount unit, files notes like “offal noodles / bubble tea / ride-hail / art book” into 10 fixed categories, then writes the advice.</p>
+        </div>
+        <div class="mini">
+          <h3>What the program does</h3>
+          <p>Replays the event log (a delete really deletes), converts amounts, totals, draws, computes the overrun. <b>Every number the AI gives is recomputed</b> and any mismatch is surfaced.</p>
+        </div>
+        <div class="mini">
+          <h3>Privacy</h3>
+          <p>The ledger is parsed in your browser and never uploaded. The API key is kept in this browser's <b>localStorage</b> (clear it any time in Settings) and sent only to api.deepseek.com. Only the category summary and sample notes leave the page — never the raw file.</p>
+        </div>
+      </aside>
+    </div>
+
+    <ol class="timeline" id="timeline" hidden></ol>
+  </section>
+
+  <!-- ==================== ② summary ==================== -->
+  <section class="view" id="view-summary" hidden>
+    <div class="view-head">
+      <div>
+        <p class="eyebrow">Step 2 / categories</p>
+        <h2 id="sumTitle">Where the money went</h2>
+      </div>
+      <div class="month-tabs" id="monthTabs"></div>
+    </div>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <div class="panel-head"><h3>Spending mix</h3><span class="muted" id="donutNote"></span></div>
+        <div class="donut-wrap">
+          <div class="donut" id="donut"><span class="donut-center" id="donutCenter"></span></div>
+          <div class="legend" id="legend"></div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3>Versus last month</h3><span class="muted" id="compareNote"></span></div>
+        <div class="compare" id="compare"></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head"><h3>Categories</h3><span class="muted" id="catNote"></span></div>
+      <div class="catlist" id="catList"></div>
+    </div>
+
+    <details class="panel details" id="txnPanel">
+      <summary><span>Transactions (<b id="txnCount">0</b>)</span><span class="muted">open to see how each one was filed</span></summary>
+      <div class="table-wrap"><table class="table" id="txnTable"></table></div>
+    </details>
+
+    <details class="panel details" id="aiPanel">
+      <summary><span>AI record (checkable)</span><span class="muted">what was sent, what came back, what did not line up</span></summary>
+      <div id="aiLog" class="ai-log"></div>
+    </details>
+
+    <div class="view-foot">
+      <button class="btn ghost" id="backTo1" type="button">← Use another ledger</button>
+      <button class="btn primary" id="toAdvice" type="button">See the advice →</button>
+    </div>
+  </section>
+
+  <!-- ==================== ③ advice ==================== -->
+  <section class="view" id="view-advice" hidden>
+    <div class="view-head">
+      <div>
+        <p class="eyebrow">Step 3 / advice · <span id="adviceMonth"></span></p>
+        <h2>Over budget — change these three things</h2>
+      </div>
+      <div class="head-actions">
+        <button class="btn ghost small" id="printBtn" type="button">Export report</button>
+      </div>
+    </div>
+
+    <div class="overrun" id="overrun"></div>
+
+    <div class="grid-2 advice-top">
+      <div class="panel pressure">
+        <div class="panel-head"><h3>Pressure point</h3><span class="muted">the category to touch this month</span></div>
+        <div id="pressureBody"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3>Weekly cap</h3><span class="muted">from the monthly budget</span></div>
+        <div id="weeklyBody"></div>
+      </div>
+    </div>
+
+    <ol class="actions" id="actions"></ol>
+
+    <div class="grid-2">
+      <div class="panel avoid">
+        <div class="panel-head"><h3>Do not take these routes</h3><span class="muted">covering a gap ≠ borrowing</span></div>
+        <ul id="avoidList"></ul>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3>Month-end checkpoint</h3><span class="muted">once before the next allowance</span></div>
+        <p id="nextCheck" class="next-check"></p>
+      </div>
+    </div>
+
+    <p class="aigap" id="aiGap"></p>
+
+    <div class="view-foot">
+      <button class="btn ghost" id="backTo2" type="button">← Back to categories</button>
+      <div class="foot-links">
+        <a class="btn ghost small" href="poster.html" target="_blank" rel="noopener">See the A3 poster ↗</a>
+        <button class="btn ghost small" id="rerunBtn" type="button">Recompute with another run</button>
+      </div>
+    </div>
+
+    <p class="disclaimer">Advice on this page is generated by a model from the category summary above; every number (amounts, percentages, the weekly figure) is recomputed by the program from the category totals. It is a reference, not financial advice. Data sources and how AI is used are in the <a href="README.md">README</a>.</p>
+  </section>
+</main>
+
+<!-- about / how it was made -->
+<footer class="app-foot">
+  <div class="foot-in">
+    <div>
+      <h4>How this was made</h4>
+      <p>Prototype for <b>PSP002</b> (Studio 8 / Group 16). Built with <b>DeepSeek</b>, model <code>deepseek-chat</code>: the model was used to write the HTML/CSS/JavaScript of these three screens, to read the ledger (unit, categories) and to draft the advice; the program computes every figure and the text was checked and edited by the group. The A3 poster is part of the same submission.</p>
+    </div>
+    <div>
+      <h4>Limits</h4>
+      <p>Sample ledger is <b>synthetic</b> — no real records. Classification is heuristic, so borderline notes can move between runs, from 0.01 to 0.99 confidence. It reads an exported file, not live spending, so anything not in the app is invisible. Advice is a reference, not financial advice. <a href="poster.html">See the A3 poster ↗</a> · <a href="README.md">README</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- settings -->
+<dialog id="settingsDialog" class="dialog">
+  <form method="dialog" id="settingsForm">
+    <h3>Settings</h3>
+    <label class="field">
+      <span>DeepSeek API key</span>
+      <input type="password" id="keyInput" placeholder="sk-…" autocomplete="off" spellcheck="false">
+      <small>Sent only to api.deepseek.com; by default it is stored in this browser's localStorage and can be cleared at any time.</small>
+    </label>
+    <div class="field-row">
+      <label class="field">
+        <span>Model</span>
+        <select id="modelSelect">
+          <option value="deepseek-chat">deepseek-chat (fast, default)</option>
+          <option value="deepseek-reasoner">deepseek-reasoner (slower, steadier)</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Monthly budget (¥)</span>
+        <input type="number" id="budgetInput" min="100" step="50" value="3500">
+      </label>
+    </div>
+    <label class="chk"><input type="checkbox" id="rememberKey" checked><span>Remember the key (localStorage)</span></label>
+    <div class="dialog-foot">
+      <button class="btn ghost small" type="button" id="clearKeyBtn">Clear stored key</button>
+      <button class="btn ghost small" type="button" id="ruleBtn">Run the rule-based version</button>
+      <button class="btn primary small" value="ok" type="submit">Save</button>
+    </div>
+    <p class="hint" id="keyState"></p>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
